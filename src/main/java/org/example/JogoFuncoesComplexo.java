@@ -4,7 +4,7 @@ import java.util.Random;
 import java.util.Scanner;
 
 /**
- * Mini Jogo RPG do Taffeson
+ * Mini Jogo RPG do herói Taffeson
  * Objetivo: Demonstrar uso de Funções, Vetores, Matrizes e Teste Unitário em Java.
  */
 public class JogoFuncoesComplexo {
@@ -16,7 +16,7 @@ public class JogoFuncoesComplexo {
     static int vidaMonstro = 50;           // Vida inicial do monstro
     public static int pocao = 2;                  // Quantidade de poções disponíveis
     static int xp = 0;                     // Experiência (XP) do herói
-    static boolean especialDisponivel = true; // Controle para o poder especial (só pode ser usado 1 vez)
+    static boolean especialDisponivel = true; // Controle para o poder especial (só pode ser utilizado 1 vez)
 
     // Vetor para armazenar o histórico de ações do herói
     static String[] historico = new String[10];
@@ -252,7 +252,7 @@ public class JogoFuncoesComplexo {
      * Exibe todas as ações armazenadas no vetor.
      */
     public static void mostrarHistorico() {
-        System.out.println("\n📜 Histórico de ações do herói:");
+        System.out.println("\n Histórico de ações do herói:");
         for (String acao : historico) {
             if (acao != null) {
                 System.out.println("- " + acao);
@@ -266,7 +266,7 @@ public class JogoFuncoesComplexo {
      * ao longo de cada turno.
      */
     public static void mostrarRegistroTurnos() {
-        System.out.println("\n📊 Registro de vidas (Turnos):");
+        System.out.println("\n Registro de vidas (Turnos):");
         for (int i = 0; i < turno; i++) {
             System.out.println("Turno " + (i + 1) + " → Vida Herói: " +
                     registroTurnos[i][0] + " | Vida Monstro: " + registroTurnos[i][1]);
