@@ -23,7 +23,7 @@ public class JogoFuncoesComplexo {
     static int indexHistorico = 0;
 
     // Matriz para registrar a vida do herói e do monstro em cada turno
-    // Coluna 0 → Vida do herói | Coluna 1 → Vida do monstro
+    // Coluna 0 -> Vida do herói | Coluna 1 -> Vida do monstro
     static int[][] registroTurnos = new int[20][2];
     static int turno = 0;
 
