@@ -9,11 +9,11 @@ public class JogoFuncoesComplexoTest {
 
     @Test
     public void testAtacar_reduzVidaDoMonstro() {
-        Random rand = new Random(1); // semente fixa para determinismo
+        Random rand = new Random(1); 
         int vidaMonstro = 50;
         int novaVida = JogoFuncoesComplexo.atacar(vidaMonstro, rand);
 
-        // Verifica que a vida do monstro diminuiu (não precisa testar o número exato)
+        // verifica que a vida do monstro diminuiu (não precisa testar o número exato)
         assertTrue(novaVida < vidaMonstro, "Monstro deve perder vida após ataque");
     }
 
@@ -25,7 +25,7 @@ public class JogoFuncoesComplexoTest {
 
         int novaVida = JogoFuncoesComplexo.usarPocao(vidaHeroi, pocao, vidaMax);
 
-        // Verifica cura
+        // verifica cura
         assertEquals(55, novaVida, "Vida deve aumentar em 15 (40 -> 55)");
     }
 }
